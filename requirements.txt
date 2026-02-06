@@ -1,0 +1,8 @@
+supabase
+langchain
+langgraph
+docling
+google-genai
+python-dotenv
+langchain-google-genai
+pydantic
